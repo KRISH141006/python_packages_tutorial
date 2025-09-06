@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+src/signal_ICT_Krish__92400133108/__init__.py
+src/signal_ICT_Krish__92400133108/operations.py
+src/signal_ICT_Krish__92400133108/trigonometric_signals.py
+src/signal_ICT_Krish__92400133108/unitary_signals.py
+src/signal_ict_krish_92400133108.egg-info/PKG-INFO
+src/signal_ict_krish_92400133108.egg-info/SOURCES.txt
+src/signal_ict_krish_92400133108.egg-info/dependency_links.txt
+src/signal_ict_krish_92400133108.egg-info/top_level.txt

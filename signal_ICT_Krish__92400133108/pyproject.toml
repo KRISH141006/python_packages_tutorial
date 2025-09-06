@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "signal-ict-krish-92400133108"
+version = "0.1.4"
+description = "A Python package for generating and manipulating signals (sine, cosine, exponential, step, impulse, ramp, and operations)."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name="Krish Sondagar", email="krishsondagar13@gmail.com" }
+]
+requires-python = ">=3.8"
+
+[project.urls]
+Homepage = "https://pypi.org/project/signal_ICT_Krish__92400133108/"
